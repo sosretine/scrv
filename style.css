@@ -183,3 +183,34 @@ footer.site a{color:#fff}
 .page-head::after,.page-head.ph-choroide::after,.page-head.ph-vasc::after{top:0;right:0;bottom:0;left:auto;width:52%;opacity:1;background:url(images/planche-lobules-choroidiens.jpg?v=20261030b) center 45%/cover no-repeat;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 22%);mask-image:linear-gradient(to right,transparent 0%,#000 22%);z-index:-1}
 .page-head .wrap > *{max-width:600px}
 @media (max-width:760px){.page-head{padding-block:52px;min-height:240px}.page-head::after,.page-head.ph-choroide::after,.page-head.ph-vasc::after{width:100%;opacity:.3;-webkit-mask-image:none;mask-image:none}}
+
+/* Films chirurgicaux : menu déroulant, vignettes, pages par congrès / pathologie / chirurgien */
+nav.main .dd{position:relative;display:flex;align-items:center}
+nav.main .dd>a::after{content:"";display:inline-block;margin-left:6px;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-3px) rotate(45deg)}
+nav.main .dd-menu{display:none;position:absolute;top:100%;left:-14px;min-width:220px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px rgba(11,36,64,.14);padding:6px;z-index:30;flex-direction:column}
+nav.main .dd:hover .dd-menu,nav.main .dd:focus-within .dd-menu{display:flex}
+nav.main .dd-menu a{padding:10px 12px;border-radius:6px;border-bottom:0;white-space:nowrap}
+nav.main .dd-menu a:hover,nav.main .dd-menu a[aria-current="page"]{background:var(--sky);border-bottom:0}
+.lib-search{display:flex;margin-top:18px;max-width:640px}
+.lib-search input{flex:1;min-height:52px;padding:12px 16px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:17px;color:var(--ink);background:#fff}
+.lib-search input:focus{outline:2px solid #fff;outline-offset:2px}
+.tcards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px}
+.tcard[hidden],[data-grp][hidden]{display:none}
+.tcard a{display:flex;flex-direction:column;height:100%;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;text-decoration:none;color:var(--navy);transition:border-color .15s,box-shadow .15s}
+.tcard a:hover{border-color:var(--blue-2);box-shadow:0 8px 24px rgba(11,36,64,.10);color:var(--navy)}
+.tcard .th{position:relative;aspect-ratio:16/9;background:var(--navy)}.tcard .th img{width:100%;height:100%;object-fit:cover;display:block}
+.tcard .vw{position:absolute;right:8px;bottom:8px;background:rgba(11,36,64,.85);color:#fff;font-size:13px;border-radius:6px;padding:1px 8px}
+.tcard .tx{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.tcard .tt{font-family:var(--head);font-weight:500;font-size:16px;line-height:1.3}
+.tcard small{color:var(--muted);font-size:14px;line-height:1.35}
+.cong{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:40px;align-items:start}
+.cong-aff{position:sticky;top:120px;border-radius:12px;overflow:hidden;box-shadow:0 14px 34px rgba(11,36,64,.18);background:var(--sky)}
+.cong-aff img{display:block;width:100%;height:auto}
+@media (max-width:860px){.cong{grid-template-columns:1fr;gap:24px}.cong-aff{position:static;max-width:260px}}
+.jump,.chips-nav{display:flex;flex-wrap:wrap;gap:8px}
+.jump a,.chips-nav a{font:600 14px var(--head);color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+.jump a:hover,.chips-nav a:hover{border-color:var(--blue);color:var(--blue)}
+.chips-nav a span{color:var(--muted);font-weight:500;margin-left:6px}
+section.surg{padding-block:28px;border-bottom:1px solid var(--line)}
+section.surg h2{font-size:24px}.surg .cnt{font:500 15px var(--body);color:var(--muted);margin-left:8px}
+section[id]{scroll-margin-top:110px}
