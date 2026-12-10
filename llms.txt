@@ -24,3 +24,10 @@
 ## English version
 
 An English version of the site is available at https://scrv.eu/en/ (films are in French).
+
+## Cas cliniques de la semaine / Clinical case of the week / 每周病例
+
+- FR : https://scrv.eu/cas-cliniques.html
+- EN : https://scrv.eu/en/cas-cliniques.html
+- 中文 : https://scrv.eu/zh/
+- Cas 1 : DR temporal supérieur opéré par indentation, récidive à 1 mois ; erreur = petit trou atrophique antérieur méconnu (deux DR d'âges différents). Discussion : https://www.reddit.com/r/slitlampphilosophy/
